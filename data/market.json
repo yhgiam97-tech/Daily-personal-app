@@ -1,52 +1,56 @@
 {
-  "asOf": "2026-11-28T01:42:00+03:00",
-  "session": "Fri 27 Nov close",
+  "asOf": "2026-12-01T01:50:00+03:00",
+  "session": "Mon 30 Nov close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7297.49,
-      "changePct": 1.6,
+      "level": 7344.73,
+      "changePct": 0.65,
       "symbol": "^GSPC",
-      "note": "Gained about 115 points in the shortened holiday session, capping its best week in over a year."
+      "note": "Added about 47 points but still ended November down roughly 3%."
     },
     {
       "name": "Nasdaq",
-      "level": 24129.5,
-      "changePct": 2.31,
+      "level": 24479.21,
+      "changePct": 1.45,
       "symbol": "^IXIC",
-      "note": "Jumped about 544 points as chip and AI stocks bounced back."
+      "note": "Rose about 350 points as AI and chip stocks kept rebounding."
     },
     {
       "name": "Dow",
-      "level": 50774.94,
-      "changePct": 1.18,
+      "level": 50823.73,
+      "changePct": 0.1,
       "symbol": "^DJI",
-      "note": "Rose about 592 points to another close above 50,000."
+      "note": "Edged up about 49 points after giving back most of an earlier gain."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Beaten-down tech and semiconductor stocks rebounded as worries about AI profitability eased; the chip index rose almost 4.7% and Micron gained about 7.6%.",
-    "Trading was light in the half-day Black Friday session, which closed at 1 p.m. ET; consumer discretionary led, helped by Amazon's roughly 4% gain on early holiday shopping data.",
-    "Vertex fell about 5% after the FDA pushed a decision on its kidney disease drug into 2027, while oil rose on fresh attacks on shipping in the Strait of Hormuz."
+    "Tech led again as AI worries eased: Alphabet rose about 7% on AI search plans, Anthropic jumped about 16%, and memory and chip makers such as Micron rallied.",
+    "Cybersecurity stocks surged, with Palo Alto Networks up about 10%, while Summit Therapeutics nearly doubled after a strong late-stage lung cancer trial result.",
+    "The gains did not undo a rough month: the S&P 500 and Nasdaq had their weakest November since 2008, and the 10-year Treasury yield sat near 4.92%."
   ],
   "events": [
-    "Sun 29 Nov: OPEC meeting.",
-    "Mon 30 Nov: US markets return to a full session, opening at 17:30 Kuwait time.",
-    "Next week: the November jobs report, with traders favouring a Fed rate hike at the 8–9 Dec meeting."
+    "Thu 3 Dec: Nvidia CEO Jensen Huang appears before the Senate Banking Committee.",
+    "Fri 4 Dec, 16:30 Kuwait time: November jobs report.",
+    "Wed 9 Dec, 22:00 Kuwait time: Fed rate decision, with markets pricing a quarter-point hike."
   ],
   "sources": [
     {
-      "title": "Yahoo Finance: Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+      "title": "Motley Fool: Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
     },
     {
-      "title": "Motley Fool: Stock Market Today, Nov. 27: S&P 500 Posts Best Week in 19 Months",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/"
+      "title": "Kiplinger: Stocks Close Out Volatile November With a Win",
+      "url": "https://kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today"
     },
     {
-      "title": "JBizNews: U.S. Stocks Close Sharply Higher in Shortened Black Friday Session",
-      "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
+      "title": "JournalArta: Nasdaq Composite Leads Wall Street Higher at the Close",
+      "url": "https://journalarta.com/en/2026/12/01/nasdaq-composite-leads-wall-street-higher-as-technology-shares-rebound/"
+    },
+    {
+      "title": "Vista Partners: Stocks rally into month-end, November 30, 2026",
+      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
     }
   ]
 }
