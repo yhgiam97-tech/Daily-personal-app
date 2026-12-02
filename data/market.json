@@ -1,52 +1,52 @@
 {
-  "asOf": "2026-12-02T01:42:00+03:00",
-  "session": "Tue 1 Dec close",
+  "asOf": "2026-12-03T01:50:00+03:00",
+  "session": "Wed 2 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7404.2,
-      "changePct": 0.81,
+      "level": 7401.26,
+      "changePct": -0.04,
       "symbol": "^GSPC",
-      "note": "Gained about 59 points for a third straight up day."
+      "note": "Slipped about 3 points, ending its three-day winning run essentially flat."
     },
     {
       "name": "Nasdaq",
-      "level": 24800.05,
-      "changePct": 1.31,
+      "level": 24689.01,
+      "changePct": -0.45,
       "symbol": "^IXIC",
-      "note": "Added about 321 points as chip and AI stocks led again."
+      "note": "Lost about 111 points as chip stocks gave back part of Tuesday's rally."
     },
     {
       "name": "Dow",
-      "level": 50935.33,
-      "changePct": 0.22,
+      "level": 51257.32,
+      "changePct": 0.63,
       "symbol": "^DJI",
-      "note": "Rose about 112 points, held back by weaker health-care names."
+      "note": "Rose about 322 points to a record close, led by health care and financials."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Chip and AI infrastructure stocks led December's first session: AMD, Nvidia, Dell, Vertiv and Corning all rose, and Bloom Energy jumped about 18% on reports it will power a SpaceX data centre.",
-    "Economic data looked firm: the ISM manufacturing index rose to 55.4 in November and October job openings climbed to about 7.74 million, the most since May 2024.",
-    "US crude oil rose nearly 5% to about $86 a barrel on Middle East supply worries, while health insurers and hospital operators such as Elevance and HCA fell."
+    "Money rotated out of tech and into defensive areas: the Philadelphia chip index fell about 2.6%, with Nvidia down about 3% after lawmakers said its CEO acknowledged some chips were diverted to China.",
+    "Health care led the gainers, with Eli Lilly and UnitedHealth each up about 2.5% and a biotech ETF hitting a record; Visa and Mastercard also helped lift the Dow.",
+    "The 10-year Treasury yield held near 5.08% and US crude rose about 1% to roughly $87; ADP said private employers added 76,000 jobs in November, and Salesforce fell about 10% after hours on a soft forecast."
   ],
   "events": [
-    "Thu 3 Dec: Nvidia CEO Jensen Huang appears before the Senate Banking Committee.",
-    "Fri 4 Dec, 16:30 Kuwait time: November jobs report.",
-    "Wed 9 Dec, 22:00 Kuwait time: Fed rate decision, with markets pricing a quarter-point hike."
+    "Thu 3 Dec: Nvidia CEO Jensen Huang faces a public Senate hearing.",
+    "Fri 4 Dec, 16:30 Kuwait time: November jobs report (forecast about 93,000).",
+    "Wed 9 Dec, 22:00 Kuwait time: Fed rate decision, with futures pricing a quarter-point hike as very likely."
   ],
   "sources": [
     {
-      "title": "Motley Fool: Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+      "title": "Vista Partners: Dow hits 51,257 as healthcare and defensives lead, tech slips (Dec 2, 2026)",
+      "url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
     },
     {
-      "title": "The Library: United States Markets Closing Report, Dec 1, 2026",
-      "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
+      "title": "BigGo Finance: New York stocks close mixed, Dow up 0.63% as semiconductor selloff weighs on Nasdaq",
+      "url": "https://finance.biggo.com/news/1fa086a7-4a63-46b0-ac2a-86c4675900fa"
     },
     {
-      "title": "Vista Partners: Wall Street opens December higher as AI rebound lifts the Nasdaq",
-      "url": "https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/"
+      "title": "Yahoo Finance: Stock Market Today, Dec. 2: Dow surges while Nasdaq slides as investors flee tech",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html"
     }
   ]
 }
