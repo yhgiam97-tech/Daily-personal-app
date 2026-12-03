@@ -1,52 +1,51 @@
 {
-  "asOf": "2026-12-03T01:50:00+03:00",
-  "session": "Wed 2 Dec close",
+  "asOf": "2026-12-04T01:42:00+03:00",
+  "session": "Thu 3 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7401.26,
-      "changePct": -0.04,
+      "level": 7405.98,
+      "changePct": 0.06,
       "symbol": "^GSPC",
-      "note": "Slipped about 3 points, ending its three-day winning run essentially flat."
+      "note": "Added about 5 points after recovering from a morning dip of roughly 0.6%."
     },
     {
       "name": "Nasdaq",
-      "level": 24689.01,
-      "changePct": -0.45,
+      "level": 24773.02,
+      "changePct": 0.34,
       "symbol": "^IXIC",
-      "note": "Lost about 111 points as chip stocks gave back part of Tuesday's rally."
+      "note": "Rose about 84 points as cybersecurity stocks surged."
     },
     {
       "name": "Dow",
-      "level": 51257.32,
-      "changePct": 0.63,
+      "level": 51156.87,
+      "changePct": -0.2,
       "symbol": "^DJI",
-      "note": "Rose about 322 points to a record close, led by health care and financials."
+      "note": "Fell about 100 points, one day after its record close."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Money rotated out of tech and into defensive areas: the Philadelphia chip index fell about 2.6%, with Nvidia down about 3% after lawmakers said its CEO acknowledged some chips were diverted to China.",
-    "Health care led the gainers, with Eli Lilly and UnitedHealth each up about 2.5% and a biotech ETF hitting a record; Visa and Mastercard also helped lift the Dow.",
-    "The 10-year Treasury yield held near 5.08% and US crude rose about 1% to roughly $87; ADP said private employers added 76,000 jobs in November, and Salesforce fell about 10% after hours on a soft forecast."
+    "Cybersecurity stocks jumped after a federal warning about AI-driven threats to encryption: Palo Alto Networks, Zscaler, CrowdStrike and Cloudflare each rose roughly 13–14%.",
+    "The same warning hit crypto: bitcoin slid to a two-year low near $52,000–54,000, dragging Coinbase, Strategy and Circle lower. Nvidia ended down about 0.8% after CEO Jensen Huang's Senate testimony on chip smuggling, having been down about 3% earlier.",
+    "Salesforce fell after a weak outlook and C3.ai dropped about 34% after withdrawing its guidance; US crude fell about 3% to near $84, and the 10-year Treasury yield held near 5.08%."
   ],
   "events": [
-    "Thu 3 Dec: Nvidia CEO Jensen Huang faces a public Senate hearing.",
-    "Fri 4 Dec, 16:30 Kuwait time: November jobs report (forecast about 93,000).",
-    "Wed 9 Dec, 22:00 Kuwait time: Fed rate decision, with futures pricing a quarter-point hike as very likely."
+    "Fri 4 Dec, 16:30 Kuwait time: November jobs report.",
+    "Wed 9 Dec, 22:00 Kuwait time: Fed rate decision, with a quarter-point hike widely expected, plus new 2027 projections."
   ],
   "sources": [
     {
-      "title": "Vista Partners: Dow hits 51,257 as healthcare and defensives lead, tech slips (Dec 2, 2026)",
-      "url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
+      "title": "Yahoo Finance: Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
     },
     {
-      "title": "BigGo Finance: New York stocks close mixed, Dow up 0.63% as semiconductor selloff weighs on Nasdaq",
-      "url": "https://finance.biggo.com/news/1fa086a7-4a63-46b0-ac2a-86c4675900fa"
+      "title": "Motley Fool: Stock Market Today, Dec. 3: Cybersecurity stocks soar as Nvidia faces Congress and the Dow slips",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
     },
     {
-      "title": "Yahoo Finance: Stock Market Today, Dec. 2: Dow surges while Nasdaq slides as investors flee tech",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html"
+      "title": "24/7 Wall St.: S&P 500 closes at 7,405 as tech lifts index while Dow slips",
+      "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm"
     }
   ]
 }
