@@ -1,51 +1,51 @@
 {
-  "asOf": "2026-12-04T01:42:00+03:00",
-  "session": "Thu 3 Dec close",
+  "asOf": "2026-12-05T01:42:00+03:00",
+  "session": "Fri 4 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7405.98,
-      "changePct": 0.06,
+      "level": 7297.07,
+      "changePct": -1.47,
       "symbol": "^GSPC",
-      "note": "Added about 5 points after recovering from a morning dip of roughly 0.6%."
+      "note": "Lost about 109 points, erasing its gain for the week."
     },
     {
       "name": "Nasdaq",
-      "level": 24773.02,
-      "changePct": 0.34,
+      "level": 24186.78,
+      "changePct": -2.37,
       "symbol": "^IXIC",
-      "note": "Rose about 84 points as cybersecurity stocks surged."
+      "note": "Dropped about 586 points as chip stocks sold off."
     },
     {
       "name": "Dow",
-      "level": 51156.87,
-      "changePct": -0.2,
+      "level": 50760.79,
+      "changePct": -0.77,
       "symbol": "^DJI",
-      "note": "Fell about 100 points, one day after its record close."
+      "note": "Fell about 396 points, its second straight daily loss."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Cybersecurity stocks jumped after a federal warning about AI-driven threats to encryption: Palo Alto Networks, Zscaler, CrowdStrike and Cloudflare each rose roughly 13–14%.",
-    "The same warning hit crypto: bitcoin slid to a two-year low near $52,000–54,000, dragging Coinbase, Strategy and Circle lower. Nvidia ended down about 0.8% after CEO Jensen Huang's Senate testimony on chip smuggling, having been down about 3% earlier.",
-    "Salesforce fell after a weak outlook and C3.ai dropped about 34% after withdrawing its guidance; US crude fell about 3% to near $84, and the 10-year Treasury yield held near 5.08%."
+    "AI stocks slumped after a Wall Street Journal report said OpenAI's annualized revenue, about $50 billion, is running roughly 20% below its internal target: Nvidia fell about 8%, with Broadcom and AMD down similar amounts and CoreWeave off about 12%.",
+    "Nvidia was also hit by reports that it will delay its quarterly filing again. Bitcoin slipped below $50,000 for the first time in about two years.",
+    "November payrolls unexpectedly fell by 6,000 while unemployment held at 4.0%; the 10-year Treasury yield eased to about 5.01%. Ulta Beauty and Kroger rose after strong results, and homebuilders gained."
   ],
   "events": [
-    "Fri 4 Dec, 16:30 Kuwait time: November jobs report.",
-    "Wed 9 Dec, 22:00 Kuwait time: Fed rate decision, with a quarter-point hike widely expected, plus new 2027 projections."
+    "Wed 9 Dec, 22:00 Kuwait time: Fed rate decision, with a quarter-point hike widely expected, plus new 2027 projections.",
+    "Mon 21 Dec, before the open: Anthropic joins the Nasdaq-100."
   ],
   "sources": [
     {
-      "title": "Yahoo Finance: Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+      "title": "AP via 96.1 BBB: Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+      "url": "https://www.961bbb.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
     },
     {
-      "title": "Motley Fool: Stock Market Today, Dec. 3: Cybersecurity stocks soar as Nvidia faces Congress and the Dow slips",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+      "title": "Yahoo Finance: Stocks plummet as OpenAI and Nvidia drag the market",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"
     },
     {
-      "title": "24/7 Wall St.: S&P 500 closes at 7,405 as tech lifts index while Dow slips",
-      "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm"
+      "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
     }
   ]
 }
