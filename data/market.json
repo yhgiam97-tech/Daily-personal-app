@@ -1,51 +1,52 @@
 {
-  "asOf": "2026-12-05T01:42:00+03:00",
-  "session": "Fri 4 Dec close",
+  "asOf": "2026-12-08T01:42:00+03:00",
+  "session": "Mon 7 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7297.07,
-      "changePct": -1.47,
+      "level": 7222.54,
+      "changePct": -1.02,
       "symbol": "^GSPC",
-      "note": "Lost about 109 points, erasing its gain for the week."
+      "note": "Lost about 75 points, a second straight drop of 1% or more."
     },
     {
       "name": "Nasdaq",
-      "level": 24186.78,
-      "changePct": -2.37,
+      "level": 23826.04,
+      "changePct": -1.49,
       "symbol": "^IXIC",
-      "note": "Dropped about 586 points as chip stocks sold off."
+      "note": "Fell about 361 points as Nvidia and other chip stocks slid again."
     },
     {
       "name": "Dow",
-      "level": 50760.79,
-      "changePct": -0.77,
+      "level": 50420.61,
+      "changePct": -0.67,
       "symbol": "^DJI",
-      "note": "Fell about 396 points, its second straight daily loss."
+      "note": "Shed about 340 points, its third straight daily loss."
     }
   ],
   "watchlist": [],
   "notes": [
-    "AI stocks slumped after a Wall Street Journal report said OpenAI's annualized revenue, about $50 billion, is running roughly 20% below its internal target: Nvidia fell about 8%, with Broadcom and AMD down similar amounts and CoreWeave off about 12%.",
-    "Nvidia was also hit by reports that it will delay its quarterly filing again. Bitcoin slipped below $50,000 for the first time in about two years.",
-    "November payrolls unexpectedly fell by 6,000 while unemployment held at 4.0%; the 10-year Treasury yield eased to about 5.01%. Ulta Beauty and Kroger rose after strong results, and homebuilders gained."
+    "Nvidia fell almost 6% after delaying its quarterly filing again and disclosing weaknesses in its financial reporting controls; reports said its board is looking into questions about CEO Jensen Huang. Micron dropped about 8%.",
+    "Tesla slid about 10% after ending merger talks with SpaceX, while Caterpillar, FedEx and United Airlines also lost ground. Doubts about whether AI spending will pay off kept weighing on tech.",
+    "The 10-year Treasury yield held near 5.01%, Brent crude eased about 1.5% to around $90 a barrel, and bitcoin traded near $47,000 after a weekend dip toward $40,000."
   ],
   "events": [
-    "Wed 9 Dec, 22:00 Kuwait time: Fed rate decision, with a quarter-point hike widely expected, plus new 2027 projections.",
+    "Wed 9 Dec, 22:00 Kuwait time: Fed rate decision at the end of its two-day meeting, with a hike widely expected.",
+    "Thu 10 Dec, 16:30 Kuwait time: November consumer price index, with inflation expected around 3.7%.",
     "Mon 21 Dec, before the open: Anthropic joins the Nasdaq-100."
   ],
   "sources": [
     {
-      "title": "AP via 96.1 BBB: Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-      "url": "https://www.961bbb.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+      "title": "AP via 96.1 BBB: Nvidia and other tech stocks drag Wall Street lower as Tesla tumbles 10%",
+      "url": "https://www.961bbb.com/2026/12/07/19770/"
     },
     {
-      "title": "Yahoo Finance: Stocks plummet as OpenAI and Nvidia drag the market",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"
+      "title": "NBC Palm Springs: Wall Street closes lower as Dow, S&P 500 and Nasdaq decline",
+      "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/07/wall-street-closes-lower-as-dow-sp-500-and-nasdaq-decline"
     },
     {
-      "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      "title": "The Motley Fool: Stock Market Today, Dec. 7",
+      "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street"
     }
   ]
 }
