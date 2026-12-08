@@ -1,52 +1,52 @@
 {
-  "asOf": "2026-12-08T01:42:00+03:00",
-  "session": "Mon 7 Dec close",
+  "asOf": "2026-12-09T01:42:00+03:00",
+  "session": "Tue 8 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7222.54,
-      "changePct": -1.02,
+      "level": 7257.08,
+      "changePct": 0.48,
       "symbol": "^GSPC",
-      "note": "Lost about 75 points, a second straight drop of 1% or more."
+      "note": "Gained about 35 points, ending a two-day slide."
     },
     {
       "name": "Nasdaq",
-      "level": 23826.04,
-      "changePct": -1.49,
+      "level": 24026.11,
+      "changePct": 0.84,
       "symbol": "^IXIC",
-      "note": "Fell about 361 points as Nvidia and other chip stocks slid again."
+      "note": "Rose about 200 points as tech rebounded, led by Microsoft."
     },
     {
       "name": "Dow",
-      "level": 50420.61,
-      "changePct": -0.67,
+      "level": 50738.8,
+      "changePct": 0.63,
       "symbol": "^DJI",
-      "note": "Shed about 340 points, its third straight daily loss."
+      "note": "Added about 318 points, snapping a three-day losing run."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Nvidia fell almost 6% after delaying its quarterly filing again and disclosing weaknesses in its financial reporting controls; reports said its board is looking into questions about CEO Jensen Huang. Micron dropped about 8%.",
-    "Tesla slid about 10% after ending merger talks with SpaceX, while Caterpillar, FedEx and United Airlines also lost ground. Doubts about whether AI spending will pay off kept weighing on tech.",
-    "The 10-year Treasury yield held near 5.01%, Brent crude eased about 1.5% to around $90 a barrel, and bitcoin traded near $47,000 after a weekend dip toward $40,000."
+    "Tech bounced back after two losing days. Microsoft rose about 4% after proposing an AI safety framework to Congress, IBM gained almost 7%, and Nvidia slipped slightly.",
+    "Cybersecurity stocks led: SailPoint jumped about 11% after lifting its profit outlook, Okta rose about 10% and CrowdStrike about 6%. Cogent Biosciences sank about 32% on an expected FDA delay, and Toll Brothers fell after missing forecasts.",
+    "The 10-year Treasury yield held near 5.00% and the VIX fear gauge eased to about 21.7 as investors waited for Wednesday's Fed decision."
   ],
   "events": [
-    "Wed 9 Dec, 22:00 Kuwait time: Fed rate decision at the end of its two-day meeting, with a hike widely expected.",
-    "Thu 10 Dec, 16:30 Kuwait time: November consumer price index, with inflation expected around 3.7%.",
-    "Mon 21 Dec, before the open: Anthropic joins the Nasdaq-100."
+    "Wed 9 Dec, 22:00 Kuwait time: Fed rate decision and new projections, with a quarter-point hike widely expected; Broadcom and Adobe report after the close.",
+    "Thu 10 Dec, 16:30 Kuwait time: November consumer price index.",
+    "Thu 10 Dec: Nvidia CEO Jensen Huang appears before the House Intelligence Committee."
   ],
   "sources": [
     {
-      "title": "AP via 96.1 BBB: Nvidia and other tech stocks drag Wall Street lower as Tesla tumbles 10%",
-      "url": "https://www.961bbb.com/2026/12/07/19770/"
+      "title": "Vista Partners: Wall Street closes higher as tech rebounds ahead of Wednesday's Fed decision",
+      "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
     },
     {
-      "title": "NBC Palm Springs: Wall Street closes lower as Dow, S&P 500 and Nasdaq decline",
-      "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/07/wall-street-closes-lower-as-dow-sp-500-and-nasdaq-decline"
+      "title": "The Motley Fool: Stock Market Today, Dec. 8",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
     },
     {
-      "title": "The Motley Fool: Stock Market Today, Dec. 7",
-      "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street"
+      "title": "MarketAlleys: Closing Tape, Tuesday, December 8, 2026",
+      "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-08"
     }
   ]
 }
