@@ -1,52 +1,56 @@
 {
-  "asOf": "2026-12-09T01:42:00+03:00",
-  "session": "Tue 8 Dec close",
+  "asOf": "2026-12-10T01:42:00+03:00",
+  "session": "Wed 9 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7257.08,
-      "changePct": 0.48,
+      "level": 7258.07,
+      "changePct": 0.01,
       "symbol": "^GSPC",
-      "note": "Gained about 35 points, ending a two-day slide."
+      "note": "Ended up about 1 point after falling as much as 1.4% following the Fed decision."
     },
     {
       "name": "Nasdaq",
-      "level": 24026.11,
-      "changePct": 0.84,
+      "level": 24063.38,
+      "changePct": 0.16,
       "symbol": "^IXIC",
-      "note": "Rose about 200 points as tech rebounded, led by Microsoft."
+      "note": "Added about 37 points, helped by a rebound in chip stocks."
     },
     {
       "name": "Dow",
-      "level": 50738.8,
-      "changePct": 0.63,
+      "level": 50735.17,
+      "changePct": -0.01,
       "symbol": "^DJI",
-      "note": "Added about 318 points, snapping a three-day losing run."
+      "note": "Slipped about 4 points after wide swings in the afternoon."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Tech bounced back after two losing days. Microsoft rose about 4% after proposing an AI safety framework to Congress, IBM gained almost 7%, and Nvidia slipped slightly.",
-    "Cybersecurity stocks led: SailPoint jumped about 11% after lifting its profit outlook, Okta rose about 10% and CrowdStrike about 6%. Cogent Biosciences sank about 32% on an expected FDA delay, and Toll Brothers fell after missing forecasts.",
-    "The 10-year Treasury yield held near 5.00% and the VIX fear gauge eased to about 21.7 as investors waited for Wednesday's Fed decision."
+    "The Fed raised its benchmark rate a quarter point to 4.00%–4.25% in a unanimous vote, its second hike this year. New projections point to two more hikes in 2027, where September's showed none, and stocks dropped before recovering.",
+    "Chip stocks helped the recovery: Micron jumped about 11% after limits on share buybacks tied to its CHIPS Act funding ended, and the Philadelphia semiconductor index rose about 3.3%. The 10-year Treasury yield eased to about 4.93%.",
+    "After the close, Broadcom rose about 3% as quarterly revenue nearly doubled to $35.4 billion and its sales forecast beat estimates. Adobe fell more than 6% after its 2027 revenue outlook came in below expectations."
   ],
   "events": [
-    "Wed 9 Dec, 22:00 Kuwait time: Fed rate decision and new projections, with a quarter-point hike widely expected; Broadcom and Adobe report after the close.",
-    "Thu 10 Dec, 16:30 Kuwait time: November consumer price index.",
-    "Thu 10 Dec: Nvidia CEO Jensen Huang appears before the House Intelligence Committee."
+    "Thu 10 Dec, 16:30 Kuwait time: November consumer price index, with economists expecting a 3.7% annual rate, plus weekly jobless claims.",
+    "Fri 11 Dec, about 00:15 Kuwait time: Costco quarterly results, after Thursday's US close.",
+    "Fri 11 Dec: US federal government funding runs out at the end of the day unless Congress acts."
   ],
   "sources": [
     {
-      "title": "Vista Partners: Wall Street closes higher as tech rebounds ahead of Wednesday's Fed decision",
-      "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+      "title": "AP via Yahoo Finance: How major US stock indexes fared Wednesday 12/9/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
     },
     {
-      "title": "The Motley Fool: Stock Market Today, Dec. 8",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+      "title": "Vista Partners: S&P 500, Dow and Nasdaq close little changed as the Fed signals more hikes",
+      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
     },
     {
-      "title": "MarketAlleys: Closing Tape, Tuesday, December 8, 2026",
-      "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-08"
+      "title": "Bloomingbit: Wall Street rises despite Fed rate hike as chip stocks rebound",
+      "url": "https://en.bloomingbit.io/feed/news/126301"
+    },
+    {
+      "title": "Yahoo Finance: Broadcom surges as AI chip growth drives stronger-than-expected outlook",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
     }
   ]
 }
