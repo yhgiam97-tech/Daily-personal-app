@@ -1,56 +1,55 @@
 {
-  "asOf": "2026-12-10T01:42:00+03:00",
-  "session": "Wed 9 Dec close",
+  "asOf": "2026-12-11T01:42:00+03:00",
+  "session": "Thu 10 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7258.07,
-      "changePct": 0.01,
+      "level": 7046.57,
+      "changePct": -2.91,
       "symbol": "^GSPC",
-      "note": "Ended up about 1 point after falling as much as 1.4% following the Fed decision."
+      "note": "Lost about 212 points, with nearly 95% of its members lower."
     },
     {
       "name": "Nasdaq",
-      "level": 24063.38,
-      "changePct": 0.16,
+      "level": 23334.34,
+      "changePct": -3.03,
       "symbol": "^IXIC",
-      "note": "Added about 37 points, helped by a rebound in chip stocks."
+      "note": "Dropped about 729 points as AI and chip names sold off."
     },
     {
       "name": "Dow",
-      "level": 50735.17,
-      "changePct": -0.01,
+      "level": 49148.59,
+      "changePct": -3.13,
       "symbol": "^DJI",
-      "note": "Slipped about 4 points after wide swings in the afternoon."
+      "note": "Fell about 1,587 points and closed back below 50,000."
     }
   ],
   "watchlist": [],
   "notes": [
-    "The Fed raised its benchmark rate a quarter point to 4.00%–4.25% in a unanimous vote, its second hike this year. New projections point to two more hikes in 2027, where September's showed none, and stocks dropped before recovering.",
-    "Chip stocks helped the recovery: Micron jumped about 11% after limits on share buybacks tied to its CHIPS Act funding ended, and the Philadelphia semiconductor index rose about 3.3%. The 10-year Treasury yield eased to about 4.93%.",
-    "After the close, Broadcom rose about 3% as quarterly revenue nearly doubled to $35.4 billion and its sales forecast beat estimates. Adobe fell more than 6% after its 2027 revenue outlook came in below expectations."
+    "November consumer prices matched forecasts: 3.7% annual inflation and core prices up 2.9%. Coming a day after the Fed's hike and its signal of two more in 2027, sticky inflation raised bets on another increase in January, and the dollar index hit its highest level in nearly two years.",
+    "AI stocks led the slide. Nvidia fell about 5% after a delayed quarterly filing listed losing CEO Jensen Huang as a risk and disclosed SEC and DOJ inquiries. Nscale paused a West Virginia data center over financing, hitting CoreWeave, Nebius and Caterpillar; Nvidia, Apple and Alphabet each lost over $100 billion in value.",
+    "Fear gauges jumped: the VIX rose about 26% to 26.2, bitcoin fell over 5% to about $47,400 and gold lost about 2.4%. The 10-year Treasury yield was little changed at about 4.93%, so bonds were not the driver."
   ],
   "events": [
-    "Thu 10 Dec, 16:30 Kuwait time: November consumer price index, with economists expecting a 3.7% annual rate, plus weekly jobless claims.",
-    "Fri 11 Dec, about 00:15 Kuwait time: Costco quarterly results, after Thursday's US close.",
-    "Fri 11 Dec: US federal government funding runs out at the end of the day unless Congress acts."
+    "Fri 11 Dec: US federal government funding expires at the end of the day; without a deal, a shutdown would begin Saturday.",
+    "Tue 15 Dec: about 303 million Anthropic shares, roughly 21% of its float, become eligible for sale."
   ],
   "sources": [
     {
-      "title": "AP via Yahoo Finance: How major US stock indexes fared Wednesday 12/9/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+      "title": "AP via Yahoo Finance: How major US stock indexes fared Thursday 12/10/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
     },
     {
-      "title": "Vista Partners: S&P 500, Dow and Nasdaq close little changed as the Fed signals more hikes",
-      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+      "title": "Yahoo Finance: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
     },
     {
-      "title": "Bloomingbit: Wall Street rises despite Fed rate hike as chip stocks rebound",
-      "url": "https://en.bloomingbit.io/feed/news/126301"
+      "title": "Vista Partners: Dow falls 1,587 points as sticky CPI, a hawkish Fed and AI funding worries rattle Wall Street",
+      "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
     },
     {
-      "title": "Yahoo Finance: Broadcom surges as AI chip growth drives stronger-than-expected outlook",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+      "title": "Yahoo News: Government shutdown 2026 latest updates",
+      "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-2026-latest-updates-181031414.html"
     }
   ]
 }
