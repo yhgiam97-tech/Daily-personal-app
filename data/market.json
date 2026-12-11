@@ -1,55 +1,56 @@
 {
-  "asOf": "2026-12-11T01:42:00+03:00",
-  "session": "Thu 10 Dec close",
+  "asOf": "2026-12-12T01:43:00+03:00",
+  "session": "Fri 11 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7046.57,
-      "changePct": -2.91,
+      "level": 7066.17,
+      "changePct": 0.28,
       "symbol": "^GSPC",
-      "note": "Lost about 212 points, with nearly 95% of its members lower."
+      "note": "Recovered about 20 points but still lost roughly 3.2% on the week."
     },
     {
       "name": "Nasdaq",
-      "level": 23334.34,
-      "changePct": -3.03,
+      "level": 23587.96,
+      "changePct": 1.09,
       "symbol": "^IXIC",
-      "note": "Dropped about 729 points as AI and chip names sold off."
+      "note": "Gained about 254 points as chip stocks bounced back."
     },
     {
       "name": "Dow",
-      "level": 49148.59,
-      "changePct": -3.13,
+      "level": 48993.88,
+      "changePct": -0.31,
       "symbol": "^DJI",
-      "note": "Fell about 1,587 points and closed back below 50,000."
+      "note": "Slipped about 155 points and finished the week down roughly 3.5%."
     }
   ],
   "watchlist": [],
   "notes": [
-    "November consumer prices matched forecasts: 3.7% annual inflation and core prices up 2.9%. Coming a day after the Fed's hike and its signal of two more in 2027, sticky inflation raised bets on another increase in January, and the dollar index hit its highest level in nearly two years.",
-    "AI stocks led the slide. Nvidia fell about 5% after a delayed quarterly filing listed losing CEO Jensen Huang as a risk and disclosed SEC and DOJ inquiries. Nscale paused a West Virginia data center over financing, hitting CoreWeave, Nebius and Caterpillar; Nvidia, Apple and Alphabet each lost over $100 billion in value.",
-    "Fear gauges jumped: the VIX rose about 26% to 26.2, bitcoin fell over 5% to about $47,400 and gold lost about 2.4%. The 10-year Treasury yield was little changed at about 4.93%, so bonds were not the driver."
+    "Chipmakers led a partial rebound after Thursday's broad sell-off: the Philadelphia semiconductor index rose about 5%, with Micron, Broadcom and Meta among the stronger names, which lifted the Nasdaq while the Dow still ended lower.",
+    "Oil fell nearly 6% to about $77 a barrel on hopes of calmer tensions with Iran, after a House resolution on military action and more tanker traffic through the Strait of Hormuz. Airline stocks jumped about 8% while oil producers and service companies fell about 5%.",
+    "Nerves eased but the week stayed rough: the VIX fell about 11% to 23.3 and the 10-year Treasury yield dipped to about 4.88%. All three indexes lost between 2.5% and 3.5% over a week shaped by the Fed's rate hike, sticky inflation and worries about funding AI data centers."
   ],
   "events": [
-    "Fri 11 Dec: US federal government funding expires at the end of the day; without a deal, a shutdown would begin Saturday.",
-    "Tue 15 Dec: about 303 million Anthropic shares, roughly 21% of its float, become eligible for sale."
+    "Fri 11 Dec: the Senate advanced a stopgap 85-14 that would fund most of the government through 19 March 2027; final passage and signing were expected before the midnight ET (08:00 Sat Kuwait) deadline.",
+    "Tue 15 Dec: about 303 million Anthropic shares, roughly 21% of its float, become eligible for sale.",
+    "Thu 17 Dec, 15:00 Kuwait: Bank of England rate decision, with traders pricing a high chance of a hike."
   ],
   "sources": [
     {
-      "title": "AP via Yahoo Finance: How major US stock indexes fared Thursday 12/10/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+      "title": "RTTNews via Yahoo Finance: Nasdaq regains some ground but Dow sees further downside",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-regains-ground-dow-sees-214823049.html"
     },
     {
-      "title": "Yahoo Finance: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+      "title": "Vista Partners: Weekly market summary, Friday 11 December 2026",
+      "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
     },
     {
-      "title": "Vista Partners: Dow falls 1,587 points as sticky CPI, a hawkish Fed and AI funding worries rattle Wall Street",
-      "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+      "title": "Government Executive: Stopgap funding bill to avert shutdown clears early Senate vote",
+      "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
     },
     {
-      "title": "Yahoo News: Government shutdown 2026 latest updates",
-      "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-2026-latest-updates-181031414.html"
+      "title": "Heritage Review: Senate clears stopgap funding bill",
+      "url": "https://heritagereview.com/senate-clears-stopgap-funding-bill-nearly-dodging-a-holiday-shutdown"
     }
   ]
 }
