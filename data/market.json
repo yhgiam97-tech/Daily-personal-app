@@ -1,56 +1,52 @@
 {
-  "asOf": "2026-12-12T01:43:00+03:00",
-  "session": "Fri 11 Dec close",
+  "asOf": "2026-12-15T01:50:00+03:00",
+  "session": "Mon 14 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7066.17,
-      "changePct": 0.28,
+      "level": 6984.58,
+      "changePct": -1.15,
       "symbol": "^GSPC",
-      "note": "Recovered about 20 points but still lost roughly 3.2% on the week."
+      "note": "Lost about 82 points and is now 10.7% below its 6 Oct record, back in correction territory."
     },
     {
       "name": "Nasdaq",
-      "level": 23587.96,
-      "changePct": 1.09,
+      "level": 23308.75,
+      "changePct": -1.18,
       "symbol": "^IXIC",
-      "note": "Gained about 254 points as chip stocks bounced back."
+      "note": "Gave back about 279 points as chip stocks reversed early gains."
     },
     {
       "name": "Dow",
-      "level": 48993.88,
-      "changePct": -0.31,
+      "level": 48499.55,
+      "changePct": -1.01,
       "symbol": "^DJI",
-      "note": "Slipped about 155 points and finished the week down roughly 3.5%."
+      "note": "Fell about 494 points, with banks and Boeing among the biggest drags."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Chipmakers led a partial rebound after Thursday's broad sell-off: the Philadelphia semiconductor index rose about 5%, with Micron, Broadcom and Meta among the stronger names, which lifted the Nasdaq while the Dow still ended lower.",
-    "Oil fell nearly 6% to about $77 a barrel on hopes of calmer tensions with Iran, after a House resolution on military action and more tanker traffic through the Strait of Hormuz. Airline stocks jumped about 8% while oil producers and service companies fell about 5%.",
-    "Nerves eased but the week stayed rough: the VIX fell about 11% to 23.3 and the 10-year Treasury yield dipped to about 4.88%. All three indexes lost between 2.5% and 3.5% over a week shaped by the Fed's rate hike, sticky inflation and worries about funding AI data centers."
+    "An early rally faded: the S&P 500 was up nearly 1% at its high but closed down over 1%. Nine of 11 sectors fell, led by communications and technology at about -1.9% each, while utilities gained.",
+    "Banks weighed most, with JPMorgan down about 2.9% on worries that high interest rates will slow borrowing and lift defaults. Chip stocks also turned lower; the Philadelphia semiconductor index fell about 3%, Intel about 5% and Boeing about 5.4%.",
+    "Oracle grew revenue 38% to $22.1 billion but posted deeply negative free cash flow on early data center spending; the stock still rose. Bristol Myers Squibb dropped about 8% on trial results, and the 10-year Treasury yield eased to about 4.86%."
   ],
   "events": [
-    "Fri 11 Dec: the Senate advanced a stopgap 85-14 that would fund most of the government through 19 March 2027; final passage and signing were expected before the midnight ET (08:00 Sat Kuwait) deadline.",
-    "Tue 15 Dec: about 303 million Anthropic shares, roughly 21% of its float, become eligible for sale.",
-    "Thu 17 Dec, 15:00 Kuwait: Bank of England rate decision, with traders pricing a high chance of a hike."
+    "Tue 15 Dec, 16:30 Kuwait: US producer price (wholesale inflation) report. The same day, a lock-up ends that lets some early Anthropic investors sell shares.",
+    "Wed 16 Dec, 16:30 Kuwait: US retail sales for November.",
+    "Thu 17 Dec, 15:00 Kuwait: Bank of England rate decision."
   ],
   "sources": [
     {
-      "title": "RTTNews via Yahoo Finance: Nasdaq regains some ground but Dow sees further downside",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-regains-ground-dow-sees-214823049.html"
+      "title": "AP via Yahoo Finance: How major US stock indexes fared Monday 12/14/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
     },
     {
-      "title": "Vista Partners: Weekly market summary, Friday 11 December 2026",
-      "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
+      "title": "The Company Chronicle: Stocks close lower, S&P 500 back in a correction",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
     },
     {
-      "title": "Government Executive: Stopgap funding bill to avert shutdown clears early Senate vote",
-      "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
-    },
-    {
-      "title": "Heritage Review: Senate clears stopgap funding bill",
-      "url": "https://heritagereview.com/senate-clears-stopgap-funding-bill-nearly-dodging-a-holiday-shutdown"
+      "title": "CEO Economy: S&P 500 sinks 1.15% as Dow falls 494 points",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14"
     }
   ]
 }
