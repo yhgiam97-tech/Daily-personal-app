@@ -1,52 +1,51 @@
 {
-  "asOf": "2026-12-15T01:50:00+03:00",
-  "session": "Mon 14 Dec close",
+  "asOf": "2026-12-16T01:50:00+03:00",
+  "session": "Tue 15 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 6984.58,
-      "changePct": -1.15,
+      "level": 6893.46,
+      "changePct": -1.30,
       "symbol": "^GSPC",
-      "note": "Lost about 82 points and is now 10.7% below its 6 Oct record, back in correction territory."
+      "note": "Lost about 91 points, its second straight drop of over 1%; still up 0.7% for 2026."
     },
     {
       "name": "Nasdaq",
-      "level": 23308.75,
-      "changePct": -1.18,
+      "level": 23106.43,
+      "changePct": -0.87,
       "symbol": "^IXIC",
-      "note": "Gave back about 279 points as chip stocks reversed early gains."
+      "note": "Shed about 202 points and is now down 0.6% for the year."
     },
     {
       "name": "Dow",
-      "level": 48499.55,
-      "changePct": -1.01,
+      "level": 47713.51,
+      "changePct": -1.62,
       "symbol": "^DJI",
-      "note": "Fell about 494 points, with banks and Boeing among the biggest drags."
+      "note": "Fell about 786 points and slipped below its 2025 close, down 0.7% for 2026."
     }
   ],
   "watchlist": [],
   "notes": [
-    "An early rally faded: the S&P 500 was up nearly 1% at its high but closed down over 1%. Nine of 11 sectors fell, led by communications and technology at about -1.9% each, while utilities gained.",
-    "Banks weighed most, with JPMorgan down about 2.9% on worries that high interest rates will slow borrowing and lift defaults. Chip stocks also turned lower; the Philadelphia semiconductor index fell about 3%, Intel about 5% and Boeing about 5.4%.",
-    "Oracle grew revenue 38% to $22.1 billion but posted deeply negative free cash flow on early data center spending; the stock still rose. Bristol Myers Squibb dropped about 8% on trial results, and the 10-year Treasury yield eased to about 4.86%."
+    "New York Fed President John Williams said more rate hikes will likely be needed next year, after the Fed raised rates on 9 Dec. Futures now lean towards another hike in January.",
+    "Wholesale prices were mixed: the headline producer price index dipped 0.1% in November, but core prices rose 0.4%, about double forecasts. All 11 S&P sectors fell, led by energy and materials, which is why the Dow lagged the Nasdaq.",
+    "Oracle jumped about 10% after its results and led the S&P 500. Pfizer fell about 5% on a weaker 2027 revenue outlook, and Coinbase was among the worst performers. The VIX fear gauge rose to about 25."
   ],
   "events": [
-    "Tue 15 Dec, 16:30 Kuwait: US producer price (wholesale inflation) report. The same day, a lock-up ends that lets some early Anthropic investors sell shares.",
-    "Wed 16 Dec, 16:30 Kuwait: US retail sales for November.",
-    "Thu 17 Dec, 15:00 Kuwait: Bank of England rate decision."
+    "Wed 16 Dec, 16:30 Kuwait: US retail sales for November; 17:45 Kuwait: S&P Global flash PMI.",
+    "Thu 17 Dec, 15:00 Kuwait: Bank of England rate decision; 16:30 Kuwait: US weekly jobless claims and housing permits."
   ],
   "sources": [
     {
-      "title": "AP via Yahoo Finance: How major US stock indexes fared Monday 12/14/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+      "title": "AP via Yahoo Finance: How major US stock indexes fared Tuesday 12/15/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
     },
     {
-      "title": "The Company Chronicle: Stocks close lower, S&P 500 back in a correction",
-      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+      "title": "The Company Chronicle: Dow drops 786 points, Dow and Nasdaq now down for 2026",
+      "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
     },
     {
-      "title": "CEO Economy: S&P 500 sinks 1.15% as Dow falls 494 points",
-      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14"
+      "title": "TheStreet Pro: Stock Market Today, December 15, 2026",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
     }
   ]
 }
