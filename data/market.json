@@ -1,51 +1,51 @@
 {
-  "asOf": "2026-12-16T01:50:00+03:00",
-  "session": "Tue 15 Dec close",
+  "asOf": "2026-12-17T01:45:00+03:00",
+  "session": "Wed 16 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 6893.46,
-      "changePct": -1.30,
+      "level": 6974.08,
+      "changePct": 1.17,
       "symbol": "^GSPC",
-      "note": "Lost about 91 points, its second straight drop of over 1%; still up 0.7% for 2026."
+      "note": "Gained about 81 points, recovering most of Tuesday's drop; up 1.9% for 2026."
     },
     {
       "name": "Nasdaq",
-      "level": 23106.43,
-      "changePct": -0.87,
+      "level": 23448.50,
+      "changePct": 1.48,
       "symbol": "^IXIC",
-      "note": "Shed about 202 points and is now down 0.6% for the year."
+      "note": "Rose about 342 points, led by chipmakers, and is back up 0.9% for the year."
     },
     {
       "name": "Dow",
-      "level": 47713.51,
-      "changePct": -1.62,
+      "level": 47916.42,
+      "changePct": 0.43,
       "symbol": "^DJI",
-      "note": "Fell about 786 points and slipped below its 2025 close, down 0.7% for 2026."
+      "note": "Added about 203 points but lagged the other two; still down 0.3% for 2026."
     }
   ],
   "watchlist": [],
   "notes": [
-    "New York Fed President John Williams said more rate hikes will likely be needed next year, after the Fed raised rates on 9 Dec. Futures now lean towards another hike in January.",
-    "Wholesale prices were mixed: the headline producer price index dipped 0.1% in November, but core prices rose 0.4%, about double forecasts. All 11 S&P sectors fell, led by energy and materials, which is why the Dow lagged the Nasdaq.",
-    "Oracle jumped about 10% after its results and led the S&P 500. Pfizer fell about 5% on a weaker 2027 revenue outlook, and Coinbase was among the worst performers. The VIX fear gauge rose to about 25."
+    "Chip stocks drove the rebound: the Philadelphia semiconductor index jumped about 6%. Apple announced an $8.5 billion US memory-chip deal with Micron, and China's account of a Trump-Xi dinner said the US is open to exporting more chips.",
+    "Data was soft: November retail sales were flat, and S&P Global's flash survey showed private-sector growth at a nine-month low. Treasury yields still rose, with the 10-year near 4.90%.",
+    "Oil climbed nearly 4%, with US crude near $78.80, on renewed Middle East tensions including attacks on tankers near Iraq's Basra port. Gold fell about 1.6% and the VIX fear gauge eased."
   ],
   "events": [
-    "Wed 16 Dec, 16:30 Kuwait: US retail sales for November; 17:45 Kuwait: S&P Global flash PMI.",
-    "Thu 17 Dec, 15:00 Kuwait: Bank of England rate decision; 16:30 Kuwait: US weekly jobless claims and housing permits."
+    "Thu 17 Dec, 15:00 Kuwait: Bank of England rate decision.",
+    "Thu 17 Dec, 16:30 Kuwait: US weekly jobless claims and November building permits."
   ],
   "sources": [
     {
-      "title": "AP via Yahoo Finance: How major US stock indexes fared Tuesday 12/15/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+      "title": "The Company Chronicle: Stocks close higher as chip stocks jump 6%",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
     },
     {
-      "title": "The Company Chronicle: Dow drops 786 points, Dow and Nasdaq now down for 2026",
-      "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+      "title": "Vista P Global: Stocks rebound as chips roar back, S&P 500 gains 1.17%",
+      "url": "https://vistapglobal.com/stocks-rebound-as-chips-roar-back-sp-500-gains-1-17-on-december-16-2026-aapl-4ag-amd-amzn-ant-dis-eprx-googl-hl-jbl-modd-mu-nvda-panw-pltr-ser-spcx-tsla/"
     },
     {
-      "title": "TheStreet Pro: Stock Market Today, December 15, 2026",
-      "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
+      "title": "StocksandNews: Market update, Wed Dec 16, 2026",
+      "url": "https://stocksandnews.com/market-update/2026/12/16/wed-dec-16-2026/"
     }
   ]
 }
