@@ -1,51 +1,52 @@
 {
-  "asOf": "2026-12-17T01:45:00+03:00",
-  "session": "Wed 16 Dec close",
+  "asOf": "2026-12-18T01:45:00+03:00",
+  "session": "Thu 17 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 6974.08,
-      "changePct": 1.17,
+      "level": 7196.60,
+      "changePct": 3.19,
       "symbol": "^GSPC",
-      "note": "Gained about 81 points, recovering most of Tuesday's drop; up 1.9% for 2026."
+      "note": "Jumped about 223 points, its second-best day of 2026, and is up 1.9% for the week."
     },
     {
       "name": "Nasdaq",
-      "level": 23448.50,
-      "changePct": 1.48,
+      "level": 24420.18,
+      "changePct": 4.14,
       "symbol": "^IXIC",
-      "note": "Rose about 342 points, led by chipmakers, and is back up 0.9% for the year."
+      "note": "Surged about 972 points on a broad chip rally; up 3.5% for the week."
     },
     {
       "name": "Dow",
-      "level": 47916.42,
-      "changePct": 0.43,
+      "level": 48973.79,
+      "changePct": 2.21,
       "symbol": "^DJI",
-      "note": "Added about 203 points but lagged the other two; still down 0.3% for 2026."
+      "note": "Added about 1,057 points, erasing its weekly loss to sit roughly flat for the week."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Chip stocks drove the rebound: the Philadelphia semiconductor index jumped about 6%. Apple announced an $8.5 billion US memory-chip deal with Micron, and China's account of a Trump-Xi dinner said the US is open to exporting more chips.",
-    "Data was soft: November retail sales were flat, and S&P Global's flash survey showed private-sector growth at a nine-month low. Treasury yields still rose, with the 10-year near 4.90%.",
-    "Oil climbed nearly 4%, with US crude near $78.80, on renewed Middle East tensions including attacks on tankers near Iraq's Basra port. Gold fell about 1.6% and the VIX fear gauge eased."
+    "Chipmakers powered the rally: the Philadelphia semiconductor index rose about 8.7%, with Nvidia up nearly 12% and AMD up about 12%. Gains built during the Commerce Secretary's Senate testimony on China chip export controls.",
+    "Micron rose about 7% ahead of its earnings, then slipped after hours despite reporting record quarterly results. Weekly jobless claims came in at 181,000, pointing to a steady job market.",
+    "Oil kept climbing, with US crude up about 3% near $80.60 after another tanker loss near the Bab al-Mandab strait. Gold rose about 2%, the dollar eased, the 10-year yield moved near 4.97%, and the VIX fell about 14%."
   ],
   "events": [
-    "Thu 17 Dec, 15:00 Kuwait: Bank of England rate decision.",
-    "Thu 17 Dec, 16:30 Kuwait: US weekly jobless claims and November building permits."
+    "Fri 18 Dec: quarterly options expiration (triple witching), which often brings heavy trading near the close.",
+    "Fri 18 Dec, 18:00 Kuwait: final University of Michigan consumer sentiment and leading economic indicators.",
+    "Fri 18 Dec, 17:30 Kuwait: US market open, the first test of whether the chip rally holds after Micron's results."
   ],
   "sources": [
     {
-      "title": "The Company Chronicle: Stocks close higher as chip stocks jump 6%",
-      "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+      "title": "AP via Yahoo Finance: How major US stock indexes fared Thursday 12/17/2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
     },
     {
-      "title": "Vista P Global: Stocks rebound as chips roar back, S&P 500 gains 1.17%",
-      "url": "https://vistapglobal.com/stocks-rebound-as-chips-roar-back-sp-500-gains-1-17-on-december-16-2026-aapl-4ag-amd-amzn-ant-dis-eprx-googl-hl-jbl-modd-mu-nvda-panw-pltr-ser-spcx-tsla/"
+      "title": "The Company Chronicle: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
     },
     {
-      "title": "StocksandNews: Market update, Wed Dec 16, 2026",
-      "url": "https://stocksandnews.com/market-update/2026/12/16/wed-dec-16-2026/"
+      "title": "Finviz: The week ahead, inflation data and final triple witching of 2026",
+      "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
     }
   ]
 }
