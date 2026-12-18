@@ -1,52 +1,52 @@
 {
-  "asOf": "2026-12-18T01:45:00+03:00",
-  "session": "Thu 17 Dec close",
+  "asOf": "2026-12-19T01:42:00+03:00",
+  "session": "Fri 18 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7196.60,
-      "changePct": 3.19,
+      "level": 7301.33,
+      "changePct": 1.46,
       "symbol": "^GSPC",
-      "note": "Jumped about 223 points, its second-best day of 2026, and is up 1.9% for the week."
+      "note": "Rose about 105 points to reclaim 7,300, its third straight gain and nearly 6% over three sessions."
     },
     {
       "name": "Nasdaq",
-      "level": 24420.18,
-      "changePct": 4.14,
+      "level": 24888.18,
+      "changePct": 1.92,
       "symbol": "^IXIC",
-      "note": "Surged about 972 points on a broad chip rally; up 3.5% for the week."
+      "note": "Added 468 points, up about 7.7% over the past three sessions."
     },
     {
       "name": "Dow",
-      "level": 48973.79,
-      "changePct": 2.21,
+      "level": 49574.63,
+      "changePct": 1.23,
       "symbol": "^DJI",
-      "note": "Added about 1,057 points, erasing its weekly loss to sit roughly flat for the week."
+      "note": "Gained about 601 points, building on Thursday's 1,057-point jump."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Chipmakers powered the rally: the Philadelphia semiconductor index rose about 8.7%, with Nvidia up nearly 12% and AMD up about 12%. Gains built during the Commerce Secretary's Senate testimony on China chip export controls.",
-    "Micron rose about 7% ahead of its earnings, then slipped after hours despite reporting record quarterly results. Weekly jobless claims came in at 181,000, pointing to a steady job market.",
-    "Oil kept climbing, with US crude up about 3% near $80.60 after another tanker loss near the Bab al-Mandab strait. Gold rose about 2%, the dollar eased, the 10-year yield moved near 4.97%, and the VIX fell about 14%."
+    "The rebound broadened beyond chips: consumer stocks led, with cruise lines up about 7% after strong Carnival results and Darden up over 6% on an Olive Garden delivery deal with Uber Eats. CrowdStrike rose almost 6%.",
+    "Chipmakers lagged after Thursday's surge. Micron fell about 6% despite record results, as its next-quarter revenue forecast came in below some hopes. Nike dropped about 7% on weak China sales.",
+    "Quarterly options expiration (triple witching) added heavy volume. The 10-year Treasury yield rose to about 4.97%, oil was roughly flat near $81, and final December consumer sentiment rose to a 10-month high."
   ],
   "events": [
-    "Fri 18 Dec: quarterly options expiration (triple witching), which often brings heavy trading near the close.",
-    "Fri 18 Dec, 18:00 Kuwait: final University of Michigan consumer sentiment and leading economic indicators.",
-    "Fri 18 Dec, 17:30 Kuwait: US market open, the first test of whether the chip rally holds after Micron's results."
+    "Wed 23 Dec: US Q3 GDP and PCE inflation data.",
+    "Thu 24 Dec: US stock markets close early for Christmas Eve, at 21:00 Kuwait.",
+    "Fri 25 Dec: US markets closed for Christmas."
   ],
   "sources": [
     {
-      "title": "AP via Yahoo Finance: How major US stock indexes fared Thursday 12/17/2026",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+      "title": "Yahoo Finance: Stock market today, Friday December 18 (live coverage)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
     },
     {
-      "title": "The Company Chronicle: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
-      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+      "title": "The Motley Fool: Stock Market Today, Dec. 18, stocks surge again as S&P 500 reclaims 7,300",
+      "url": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue"
     },
     {
-      "title": "Finviz: The week ahead, inflation data and final triple witching of 2026",
-      "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+      "title": "Thrive in Markets: Economic calendar, week of 21 Dec 2026",
+      "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
     }
   ]
 }
