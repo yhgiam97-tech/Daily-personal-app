@@ -1,48 +1,52 @@
 {
-  "asOf": "2026-12-19T01:42:00+03:00",
-  "session": "Fri 18 Dec close",
+  "asOf": "2026-12-22T01:47:00+03:00",
+  "session": "Mon 21 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7301.33,
-      "changePct": 1.46,
+      "level": 7349.16,
+      "changePct": 0.66,
       "symbol": "^GSPC",
-      "note": "Rose about 105 points to reclaim 7,300, its third straight gain and nearly 6% over three sessions."
+      "note": "Up about 48 points for a fourth straight gain, now roughly 6% below its record high."
     },
     {
       "name": "Nasdaq",
-      "level": 24888.18,
-      "changePct": 1.92,
+      "level": 25017.28,
+      "changePct": 0.52,
       "symbol": "^IXIC",
-      "note": "Added 468 points, up about 7.7% over the past three sessions."
+      "note": "Added 129 points to close above 25,000, though chipmakers lagged."
     },
     {
       "name": "Dow",
-      "level": 49574.63,
-      "changePct": 1.23,
+      "level": 49799.83,
+      "changePct": 0.45,
       "symbol": "^DJI",
-      "note": "Gained about 601 points, building on Thursday's 1,057-point jump."
+      "note": "Gained about 225 points, edging closer to 50,000."
     }
   ],
   "watchlist": [],
   "notes": [
-    "The rebound broadened beyond chips: consumer stocks led, with cruise lines up about 7% after strong Carnival results and Darden up over 6% on an Olive Garden delivery deal with Uber Eats. CrowdStrike rose almost 6%.",
-    "Chipmakers lagged after Thursday's surge. Micron fell about 6% despite record results, as its next-quarter revenue forecast came in below some hopes. Nike dropped about 7% on weak China sales.",
-    "Quarterly options expiration (triple witching) added heavy volume. The 10-year Treasury yield rose to about 4.97%, oil was roughly flat near $81, and final December consumer sentiment rose to a 10-month high."
+    "Communication services led, with Alphabet up about 2.7% and Meta up 1.4%. General Motors jumped 7.4% on joining the Nasdaq 100, while Anthropic fell 4.2% in its first session in that index.",
+    "Chip stocks were mixed: the Philadelphia semiconductor index fell 0.7% as the Senate passed a bill to curb AI chip exports and Congress probes Nvidia. Broadcom still rose 2.4%; AMD and Micron slipped.",
+    "Vistra rose 6.5% on a nuclear project plan with X-Energy, and Cars.com soared 32% on a $17-a-share cash deal from Capital One. The 10-year Treasury yield rose to about 5.01% and Brent crude gained 0.7%."
   ],
   "events": [
-    "Wed 23 Dec: US Q3 GDP and PCE inflation data.",
-    "Thu 24 Dec: US stock markets close early for Christmas Eve, at 21:00 Kuwait.",
-    "Fri 25 Dec: US markets closed for Christmas."
+    "Tue 22 Dec: US consumer confidence for December, 18:00 Kuwait.",
+    "Wed 23 Dec: US November PCE inflation and the third Q3 GDP estimate, both at 16:30 Kuwait.",
+    "Thu 24 Dec: US stocks close early at 21:00 Kuwait; markets are shut Fri 25 Dec for Christmas."
   ],
   "sources": [
     {
-      "title": "Yahoo Finance: Stock market today, Friday December 18 (live coverage)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+      "title": "BNN Bloomberg (AP): U.S. stocks roll to another gain, Dec 21",
+      "url": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october"
     },
     {
-      "title": "The Motley Fool: Stock Market Today, Dec. 18, stocks surge again as S&P 500 reclaims 7,300",
-      "url": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue"
+      "title": "MarketScreener (Reuters): Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+      "url": "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223"
+    },
+    {
+      "title": "Yahoo Finance (AP): How major US stock indexes fared Monday 12/21/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
     },
     {
       "title": "Thrive in Markets: Economic calendar, week of 21 Dec 2026",
