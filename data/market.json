@@ -1,56 +1,55 @@
 {
-  "asOf": "2026-12-22T01:47:00+03:00",
-  "session": "Mon 21 Dec close",
+  "asOf": "2026-12-23T01:42:00+03:00",
+  "session": "Tue 22 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7349.16,
-      "changePct": 0.66,
+      "level": 7318.07,
+      "changePct": -0.42,
       "symbol": "^GSPC",
-      "note": "Up about 48 points for a fourth straight gain, now roughly 6% below its record high."
+      "note": "Down about 31 points, ending a four-day winning streak even though most of its stocks rose."
     },
     {
       "name": "Nasdaq",
-      "level": 25017.28,
-      "changePct": 0.52,
+      "level": 24745.98,
+      "changePct": -1.08,
       "symbol": "^IXIC",
-      "note": "Added 129 points to close above 25,000, though chipmakers lagged."
+      "note": "Lost 271 points and slipped back below 25,000 as chipmakers sold off."
     },
     {
       "name": "Dow",
-      "level": 49799.83,
-      "changePct": 0.45,
+      "level": 49781.23,
+      "changePct": -0.04,
       "symbol": "^DJI",
-      "note": "Gained about 225 points, edging closer to 50,000."
+      "note": "Nearly flat, down about 19 points."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Communication services led, with Alphabet up about 2.7% and Meta up 1.4%. General Motors jumped 7.4% on joining the Nasdaq 100, while Anthropic fell 4.2% in its first session in that index.",
-    "Chip stocks were mixed: the Philadelphia semiconductor index fell 0.7% as the Senate passed a bill to curb AI chip exports and Congress probes Nvidia. Broadcom still rose 2.4%; AMD and Micron slipped.",
-    "Vistra rose 6.5% on a nuclear project plan with X-Energy, and Cars.com soared 32% on a $17-a-share cash deal from Capital One. The 10-year Treasury yield rose to about 5.01% and Brent crude gained 0.7%."
+    "Chip stocks fell after the House passed a bill to keep the most advanced US chips and chipmaking tools out of China; it now goes to President Trump. The VanEck semiconductor fund dropped over 4%, with AMD down 5.8% and Broadcom down 2.7%.",
+    "Nvidia fell 4.6% and was the biggest drag on the S&P 500 after S&P Global Ratings cut its credit rating one notch to AA-, citing export-control investigations. Anthropic dropped about 7%, while Gilead rose 3.8% on an FDA approval for a myeloma therapy.",
+    "Conference Board consumer confidence fell to 92.2 in December from 102.4, well below forecasts and the sharpest monthly drop since April 2020. Brent crude jumped 3.6% to about $93.90 on renewed ship attacks near Hormuz, and the 10-year Treasury yield held near 5.01%."
   ],
   "events": [
-    "Tue 22 Dec: US consumer confidence for December, 18:00 Kuwait.",
     "Wed 23 Dec: US November PCE inflation and the third Q3 GDP estimate, both at 16:30 Kuwait.",
     "Thu 24 Dec: US stocks close early at 21:00 Kuwait; markets are shut Fri 25 Dec for Christmas."
   ],
   "sources": [
     {
-      "title": "BNN Bloomberg (AP): U.S. stocks roll to another gain, Dec 21",
-      "url": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october"
+      "title": "AP via 96.1 BBB: The closing bell, tech stocks break Wall Street's 4-day winning streak",
+      "url": "https://www.961bbb.com/2026/12/22/the-closing-bell-tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"
     },
     {
-      "title": "MarketScreener (Reuters): Wall St closes higher for fourth straight day as Alphabet, Meta climb",
-      "url": "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223"
+      "title": "Vista Global: Wall Street slips as chip curbs, Nvidia downgrade, higher oil and weak confidence end four-day rally",
+      "url": "https://vistapglobal.com/wall-street-slips-as-chip-curbs-nvidia-downgrade-higher-oil-and-weak-confidence-end-four-day-rally-tuesday-december-22-2026-amrz-ant-cibr-eprx-hstxf-modd-nvda-ser-spcx-tenb-well/"
     },
     {
-      "title": "Yahoo Finance (AP): How major US stock indexes fared Monday 12/21/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
+      "title": "Kitco (Reuters): US consumer confidence falls in December amid stock market selloff",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-22/us-consumer-confidence-falls-december-amid-stock-market-selloff"
     },
     {
-      "title": "Thrive in Markets: Economic calendar, week of 21 Dec 2026",
-      "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+      "title": "Stock Titan: Stock market today live, December 22, 2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
     }
   ]
 }
