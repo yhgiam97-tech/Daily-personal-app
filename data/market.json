@@ -1,55 +1,52 @@
 {
-  "asOf": "2026-12-23T01:42:00+03:00",
-  "session": "Tue 22 Dec close",
+  "asOf": "2026-12-24T01:42:00+03:00",
+  "session": "Wed 23 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7318.07,
-      "changePct": -0.42,
+      "level": 7378.44,
+      "changePct": 0.82,
       "symbol": "^GSPC",
-      "note": "Down about 31 points, ending a four-day winning streak even though most of its stocks rose."
+      "note": "Up about 60 points, winning back Tuesday's loss and more."
     },
     {
       "name": "Nasdaq",
-      "level": 24745.98,
-      "changePct": -1.08,
+      "level": 25028.96,
+      "changePct": 1.14,
       "symbol": "^IXIC",
-      "note": "Lost 271 points and slipped back below 25,000 as chipmakers sold off."
+      "note": "Gained 283 points and closed back above 25,000 as chipmakers rebounded."
     },
     {
       "name": "Dow",
-      "level": 49781.23,
-      "changePct": -0.04,
+      "level": 50106.46,
+      "changePct": 0.65,
       "symbol": "^DJI",
-      "note": "Nearly flat, down about 19 points."
+      "note": "Rose 325 points to finish above 50,000."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Chip stocks fell after the House passed a bill to keep the most advanced US chips and chipmaking tools out of China; it now goes to President Trump. The VanEck semiconductor fund dropped over 4%, with AMD down 5.8% and Broadcom down 2.7%.",
-    "Nvidia fell 4.6% and was the biggest drag on the S&P 500 after S&P Global Ratings cut its credit rating one notch to AA-, citing export-control investigations. Anthropic dropped about 7%, while Gilead rose 3.8% on an FDA approval for a myeloma therapy.",
-    "Conference Board consumer confidence fell to 92.2 in December from 102.4, well below forecasts and the sharpest monthly drop since April 2020. Brent crude jumped 3.6% to about $93.90 on renewed ship attacks near Hormuz, and the 10-year Treasury yield held near 5.01%."
+    "Chip and AI stocks bounced back after Tuesday's sharp drop: Nvidia rose 4.4% and Anthropic jumped about 11%, recovering a two-day slide tied to its IPO lockup expiry. The chip export bill still awaits President Trump's decision.",
+    "Oil fell about 3.5% to roughly $81, which helped lift airline stocks; rare-earth miners also rose on reports that China may limit rare-earth exports.",
+    "November PCE inflation came in hotter than expected, with core prices up 3.4% from a year earlier, the highest since late 2023; Q3 growth was confirmed at a 4.3% annual rate. The 10-year Treasury yield held near 5.03%, and futures price a strong chance of another Fed hike in January."
   ],
   "events": [
-    "Wed 23 Dec: US November PCE inflation and the third Q3 GDP estimate, both at 16:30 Kuwait.",
-    "Thu 24 Dec: US stocks close early at 21:00 Kuwait; markets are shut Fri 25 Dec for Christmas."
+    "Thu 24 Dec: US stocks close early at 21:00 Kuwait; markets are shut Fri 25 Dec for Christmas.",
+    "Mon 28 Dec: regular trading resumes, opening at 17:30 Kuwait.",
+    "Tue 5 Jan: another Anthropic lockup tranche of up to 303 million shares can be sold."
   ],
   "sources": [
     {
-      "title": "AP via 96.1 BBB: The closing bell, tech stocks break Wall Street's 4-day winning streak",
-      "url": "https://www.961bbb.com/2026/12/22/the-closing-bell-tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"
+      "title": "AP via ABC News: How major US stock indexes fared Wednesday 12/23/2026",
+      "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
     },
     {
-      "title": "Vista Global: Wall Street slips as chip curbs, Nvidia downgrade, higher oil and weak confidence end four-day rally",
-      "url": "https://vistapglobal.com/wall-street-slips-as-chip-curbs-nvidia-downgrade-higher-oil-and-weak-confidence-end-four-day-rally-tuesday-december-22-2026-amrz-ant-cibr-eprx-hstxf-modd-nvda-ser-spcx-tenb-well/"
+      "title": "Motley Fool: Stock Market Today, Dec. 23: Dow tops 50,000, Nasdaq surges as falling oil prices fuel a holiday rebound",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/"
     },
     {
-      "title": "Kitco (Reuters): US consumer confidence falls in December amid stock market selloff",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-22/us-consumer-confidence-falls-december-amid-stock-market-selloff"
-    },
-    {
-      "title": "Stock Titan: Stock market today live, December 22, 2026",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+      "title": "Yahoo Finance: Stock market today, Wednesday December 23 (live)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
     }
   ]
 }
