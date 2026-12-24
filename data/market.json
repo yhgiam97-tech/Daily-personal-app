@@ -1,52 +1,56 @@
 {
-  "asOf": "2026-12-24T01:42:00+03:00",
-  "session": "Wed 23 Dec close",
+  "asOf": "2026-12-25T01:42:00+03:00",
+  "session": "Thu 24 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7378.44,
-      "changePct": 0.82,
+      "level": 7430.93,
+      "changePct": 0.71,
       "symbol": "^GSPC",
-      "note": "Up about 60 points, winning back Tuesday's loss and more."
+      "note": "Up about 52 points in the half-day session, for a second straight weekly gain."
     },
     {
       "name": "Nasdaq",
-      "level": 25028.96,
-      "changePct": 1.14,
+      "level": 25187.15,
+      "changePct": 0.63,
       "symbol": "^IXIC",
-      "note": "Gained 283 points and closed back above 25,000 as chipmakers rebounded."
+      "note": "Gained 158 points even as the chip index slipped about 0.9%."
     },
     {
       "name": "Dow",
-      "level": 50106.46,
-      "changePct": 0.65,
+      "level": 50539.15,
+      "changePct": 0.86,
       "symbol": "^DJI",
-      "note": "Rose 325 points to finish above 50,000."
+      "note": "Rose 433 points, building on Wednesday's move above 50,000."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Chip and AI stocks bounced back after Tuesday's sharp drop: Nvidia rose 4.4% and Anthropic jumped about 11%, recovering a two-day slide tied to its IPO lockup expiry. The chip export bill still awaits President Trump's decision.",
-    "Oil fell about 3.5% to roughly $81, which helped lift airline stocks; rare-earth miners also rose on reports that China may limit rare-earth exports.",
-    "November PCE inflation came in hotter than expected, with core prices up 3.4% from a year earlier, the highest since late 2023; Q3 growth was confirmed at a 4.3% annual rate. The 10-year Treasury yield held near 5.03%, and futures price a strong chance of another Fed hike in January."
+    "Stocks rose in a shortened Christmas Eve session after the US and China agreed to extend their trade truce by six months, to July 10, 2027, easing worries about tariffs and critical-materials supplies.",
+    "Megacaps led: communication services gained about 1.2% on Meta and Alphabet, and banks rose. Chipmakers lagged after President Trump said he will sign the bill banning sales of the most powerful AI chips to China, and Beijing signalled possible retaliation.",
+    "Trading was thin, at roughly 10.4 billion shares against an 18.6 billion average. The 10-year Treasury yield stayed near 5.03%, and deal news drove some big single-stock moves, including XPLR Infrastructure nearly doubling on a buyout offer."
   ],
   "events": [
-    "Thu 24 Dec: US stocks close early at 21:00 Kuwait; markets are shut Fri 25 Dec for Christmas.",
+    "Fri 25 Dec: US markets are closed for Christmas.",
     "Mon 28 Dec: regular trading resumes, opening at 17:30 Kuwait.",
     "Tue 5 Jan: another Anthropic lockup tranche of up to 303 million shares can be sold."
   ],
   "sources": [
     {
-      "title": "AP via ABC News: How major US stock indexes fared Wednesday 12/23/2026",
-      "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+      "title": "Motley Fool: Stock Market Today, Dec. 24: Stocks keep climbing as easing trade tensions fuel a Santa Claus rally",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
     },
     {
-      "title": "Motley Fool: Stock Market Today, Dec. 23: Dow tops 50,000, Nasdaq surges as falling oil prices fuel a holiday rebound",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/"
+      "title": "N Globe News: Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment",
+      "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
     },
     {
-      "title": "Yahoo Finance: Stock market today, Wednesday December 23 (live)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+      "title": "Stock Titan: Stock Market Today, December 24, 2026: US stocks close higher on Christmas Eve",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    },
+    {
+      "title": "Daily Letter: Dow rises 432.69 points to 50,539.15 in the Christmas Eve close",
+      "url": "https://dailyletter.us/story/dow-rises-432-69-points-50539-15-christmas-eve-close-s-p-500-gains-0-71-percent"
     }
   ]
 }
