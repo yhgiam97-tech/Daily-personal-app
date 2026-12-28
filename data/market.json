@@ -1,56 +1,56 @@
 {
-  "asOf": "2026-12-25T01:42:00+03:00",
-  "session": "Thu 24 Dec close",
+  "asOf": "2026-12-29T01:42:00+03:00",
+  "session": "Mon 28 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7430.93,
-      "changePct": 0.71,
+      "level": 7418.97,
+      "changePct": -0.16,
       "symbol": "^GSPC",
-      "note": "Up about 52 points in the half-day session, for a second straight weekly gain."
+      "note": "Slipped about 12 points, recovering much of a deeper midday dip."
     },
     {
       "name": "Nasdaq",
-      "level": 25187.15,
-      "changePct": 0.63,
+      "level": 25090.63,
+      "changePct": -0.38,
       "symbol": "^IXIC",
-      "note": "Gained 158 points even as the chip index slipped about 0.9%."
+      "note": "Fell about 97 points with tech and communication services leading declines."
     },
     {
       "name": "Dow",
-      "level": 50539.15,
-      "changePct": 0.86,
+      "level": 50481.92,
+      "changePct": -0.11,
       "symbol": "^DJI",
-      "note": "Rose 433 points, building on Wednesday's move above 50,000."
+      "note": "Down 57 points but held above the 50,000 mark."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Stocks rose in a shortened Christmas Eve session after the US and China agreed to extend their trade truce by six months, to July 10, 2027, easing worries about tariffs and critical-materials supplies.",
-    "Megacaps led: communication services gained about 1.2% on Meta and Alphabet, and banks rose. Chipmakers lagged after President Trump said he will sign the bill banning sales of the most powerful AI chips to China, and Beijing signalled possible retaliation.",
-    "Trading was thin, at roughly 10.4 billion shares against an 18.6 billion average. The 10-year Treasury yield stayed near 5.03%, and deal news drove some big single-stock moves, including XPLR Infrastructure nearly doubling on a buyout offer."
+    "Stocks eased as the final trading week of 2026 began, after a US military strike on Cuba and news that the bill tightening chip export controls on China will become law without the President's signature.",
+    "Chipmakers fell early but the semiconductor index finished up about 0.8%, led by Broadcom. Consumer staples were the strongest sector, while communication services and cruise lines lagged; rare-earth miners jumped.",
+    "The 10-year Treasury yield held near 5.04% and the VIX rose to about 15.6. Natural gas plunged roughly 15% on warmer forecasts, oil and gold slipped about 1%, and the November goods trade deficit came in wider than expected."
   ],
   "events": [
-    "Fri 25 Dec: US markets are closed for Christmas.",
-    "Mon 28 Dec: regular trading resumes, opening at 17:30 Kuwait.",
+    "Wed 30 Dec: Federal Reserve minutes from the December meeting, 22:00 Kuwait.",
+    "Fri 1 Jan: US markets are closed for New Year's Day.",
     "Tue 5 Jan: another Anthropic lockup tranche of up to 303 million shares can be sold."
   ],
   "sources": [
     {
-      "title": "Motley Fool: Stock Market Today, Dec. 24: Stocks keep climbing as easing trade tensions fuel a Santa Claus rally",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+      "title": "AP via Yahoo Finance: How major US stock indexes fared Monday 12/28/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
     },
     {
-      "title": "N Globe News: Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment",
-      "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+      "title": "The Company Chronicle: Stocks close lower on Cuba and China curbs, but the chip index rose 0.8%",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
     },
     {
-      "title": "Stock Titan: Stock Market Today, December 24, 2026: US stocks close higher on Christmas Eve",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+      "title": "Benzinga: Tech Slips on Cuba Strike, China Chip Curbs: Stock Market Today",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64458985/stock-market-today-cuba-strike-china-chip-curbs-natural-gas"
     },
     {
-      "title": "Daily Letter: Dow rises 432.69 points to 50,539.15 in the Christmas Eve close",
-      "url": "https://dailyletter.us/story/dow-rises-432-69-points-50539-15-christmas-eve-close-s-p-500-gains-0-71-percent"
+      "title": "TipRanks: Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump's Chip Bill Reversal",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins"
     }
   ]
 }
