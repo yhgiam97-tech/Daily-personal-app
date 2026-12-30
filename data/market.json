@@ -1,56 +1,56 @@
 {
-  "asOf": "2026-12-30T01:42:00+03:00",
-  "session": "Tue 29 Dec close",
+  "asOf": "2026-12-31T01:42:00+03:00",
+  "session": "Wed 30 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7393.4,
-      "changePct": -0.34,
+      "level": 7331.44,
+      "changePct": -0.84,
       "symbol": "^GSPC",
-      "note": "Lost about 26 points for a second straight decline."
+      "note": "Lost about 62 points for a third straight decline."
     },
     {
       "name": "Nasdaq",
-      "level": 24936.33,
-      "changePct": -0.61,
+      "level": 24729.82,
+      "changePct": -0.83,
       "symbol": "^IXIC",
-      "note": "Fell about 154 points as big tech and chipmakers slipped again."
+      "note": "Fell about 207 points as Nvidia, Meta and Micron slid."
     },
     {
       "name": "Dow",
-      "level": 50455.94,
-      "changePct": -0.05,
+      "level": 49962.51,
+      "changePct": -0.98,
       "symbol": "^DJI",
-      "note": "Nearly flat, down 26 points and still above 50,000."
+      "note": "Dropped about 493 points and closed back below 50,000."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Big tech and chip stocks led a second day of losses: Micron fell about 4.5%, Alphabet and Broadcom about 1.5%, and Nvidia about 1.2%, amid worries over US chip export limits and Chinese competition in memory chips.",
-    "The 10-year Treasury yield rose to about 5.07% after a weakly received seven-year note auction, and traders positioned ahead of the Fed's December minutes, with markets pricing a strong chance of another rate hike next month.",
-    "Energy stocks gained about 1.3% and rare-earth and cybersecurity names rallied, while travel stocks fell after the US strikes on Cuba. The S&P 500 and Dow flashed a 'death cross', their first since April 2025."
+    "Minutes from the Fed's December meeting showed nearly all officials expect more rate increases next year, and a couple had favoured a bigger half-point hike. Stocks were already lower before the release and stayed down afterwards.",
+    "Tech led the decline: Nvidia fell about 2.5%, Meta about 2%, and Micron and Apple around 1-2%. Small caps fared worse, with the Russell 2000 down about 1.5%, and the VIX fear gauge rose about 8% to near 17.",
+    "Bond yields barely moved, with the 10-year steady at about 5.06%. Oil fell over 2% after a large US crude stockpile build, while cybersecurity stocks rose on worries about AI-driven hacking."
   ],
   "events": [
-    "Wed 30 Dec: Federal Reserve minutes from the December meeting, 22:00 Kuwait.",
-    "Thu 31 Dec: weekly US jobless claims, 16:30 Kuwait.",
-    "Fri 1 Jan: US markets are closed for New Year's Day."
+    "Thu 31 Dec: weekly US jobless claims at 16:30 Kuwait, then the last trading day of 2026.",
+    "Fri 1 Jan: US markets are closed for New Year's Day.",
+    "Tue 26 - Wed 27 Jan: next Fed policy meeting."
   ],
   "sources": [
     {
-      "title": "AP via Yahoo Finance: How major US stock indexes fared Tuesday 12/29/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+      "title": "AP via Yahoo Finance: How major US stock indexes fared Wednesday 12/30/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
     },
     {
-      "title": "The Company Chronicle: S&P 500 and Dow flash their first death crosses since April 2025 as the 10-year yield hits 5.07%",
-      "url": "https://thecompanychronicle.com/story/stocks-close-death-cross-sp500-dow-yields-5-07-december-29-2026"
+      "title": "The Company Chronicle: Stocks close lower on Fed hike signals: S&P 500 falls 0.8%, Dow sheds 493 points",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
     },
     {
-      "title": "StockTitan: Stock Market Today Live, December 29, 2026: Tech Stocks Drag the Market Lower",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+      "title": "Yahoo Finance: Stock market today, Wednesday December 30",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
     },
     {
-      "title": "Bloomberg via swissinfo: Stocks Churn, Bonds Fall in Run-Up to Fed Minutes",
-      "url": "https://www.swissinfo.ch/eng/stocks-churn,-bonds-fall-in-run-up-to-fed-minutes:-markets-wrap/92608019"
+      "title": "Newsquawk: Weekly Economic Calendar 28th - 1st January 2027",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
     }
   ]
 }
