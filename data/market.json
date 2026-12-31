@@ -1,56 +1,56 @@
 {
-  "asOf": "2026-12-31T01:42:00+03:00",
-  "session": "Wed 30 Dec close",
+  "asOf": "2027-01-01T01:45:00+03:00",
+  "session": "Thu 31 Dec close",
   "indices": [
     {
       "name": "S&P 500",
-      "level": 7331.44,
-      "changePct": -0.84,
+      "level": 7265.61,
+      "changePct": -0.9,
       "symbol": "^GSPC",
-      "note": "Lost about 62 points for a third straight decline."
+      "note": "Lost about 66 points for a fourth straight decline, ending 2026 up about 6%."
     },
     {
       "name": "Nasdaq",
-      "level": 24729.82,
-      "changePct": -0.83,
+      "level": 24493.17,
+      "changePct": -0.96,
       "symbol": "^IXIC",
-      "note": "Fell about 207 points as Nvidia, Meta and Micron slid."
+      "note": "Fell about 237 points, finishing the year up about 5.4%."
     },
     {
       "name": "Dow",
-      "level": 49962.51,
-      "changePct": -0.98,
+      "level": 49520.78,
+      "changePct": -0.88,
       "symbol": "^DJI",
-      "note": "Dropped about 493 points and closed back below 50,000."
+      "note": "Dropped about 442 points, leaving a yearly gain of about 3%."
     }
   ],
   "watchlist": [],
   "notes": [
-    "Minutes from the Fed's December meeting showed nearly all officials expect more rate increases next year, and a couple had favoured a bigger half-point hike. Stocks were already lower before the release and stayed down afterwards.",
-    "Tech led the decline: Nvidia fell about 2.5%, Meta about 2%, and Micron and Apple around 1-2%. Small caps fared worse, with the Russell 2000 down about 1.5%, and the VIX fear gauge rose about 8% to near 17.",
-    "Bond yields barely moved, with the 10-year steady at about 5.06%. Oil fell over 2% after a large US crude stockpile build, while cybersecurity stocks rose on worries about AI-driven hacking."
+    "Stocks closed out 2026 on a four-day losing streak. President Trump announced a 15% tariff on refined copper imports starting 1 January, and a report that he is weighing renewed strikes on Iran added to the unease.",
+    "Oil jumped roughly 6% on the Iran worries, which hit fuel-sensitive stocks: airlines such as JetBlue and Frontier fell sharply, and cruise lines slid too. Copper miners went the other way, with Freeport-McMoRan up about 12.5%.",
+    "Tech and growth stocks lagged, with Microsoft down about 2%. Weekly jobless claims rose slightly to 188,000, still a low level, and gold gained about 1.5%."
   ],
   "events": [
-    "Thu 31 Dec: weekly US jobless claims at 16:30 Kuwait, then the last trading day of 2026.",
-    "Fri 1 Jan: US markets are closed for New Year's Day.",
-    "Tue 26 - Wed 27 Jan: next Fed policy meeting."
+    "Fri 1 Jan: US markets closed for New Year's Day; trading resumes Mon 4 Jan at 17:30 Kuwait.",
+    "Tue 5 Jan: ISM manufacturing index and JOLTS job openings at 18:00 Kuwait.",
+    "Fri 8 Jan: December US jobs report at 16:30 Kuwait."
   ],
   "sources": [
     {
-      "title": "AP via Yahoo Finance: How major US stock indexes fared Wednesday 12/30/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+      "title": "AP via Yahoo Finance: How major US stock indexes fared Thursday 12/31/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
     },
     {
-      "title": "The Company Chronicle: Stocks close lower on Fed hike signals: S&P 500 falls 0.8%, Dow sheds 493 points",
-      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+      "title": "The Motley Fool: Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq tumble as oil surges and copper tariffs shake Wall Street",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
     },
     {
-      "title": "Yahoo Finance: Stock market today, Wednesday December 30",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      "title": "Benzinga: S&P 500 slides as copper soars, oil jumps",
+      "url": "https://benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026"
     },
     {
-      "title": "Newsquawk: Weekly Economic Calendar 28th - 1st January 2027",
-      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+      "title": "Earnings Whispers: US economic calendar, week of 4 January 2027",
+      "url": "https://www.earningswhispers.com/economic-calendar/20270104"
     }
   ]
 }
